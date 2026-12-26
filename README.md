@@ -11,6 +11,3 @@ Python 3.x and pillow library is required for script to work. Use `pip3 install 
 
 ## Usage
 There are two ways, first way is just double click .py file, second way is opening cmd and type `python jermatyper.py`.
-
-## Other notes
-Sorry if my english isn't perfect.
