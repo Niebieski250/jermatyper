@@ -8,8 +8,8 @@ For working punctuation there are only exclamation mark and period but it is use
 ## Requirements and installation
 Python 3.x and pillow library is required for script to work. Use `pip3 install -r requirements.txt` for pillow library.
 
-## How to open it
-There are two ways, first way is just double click .py file, second way is opening cmd and typing `python jermatyper.py`.
+## Usage
+There are two ways, first way is just double click .py file, second way is opening cmd and type `python jermatyper.py`.
 
 ## Other notes
 Sorry if my english isn't perfect.
